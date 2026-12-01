@@ -14,5 +14,8 @@ credentials*.json
 .pypirc
 node_modules/
 __pycache__/
+dist/
+# 冒烟/诊断截图与日志
+scripts/shots/
 .venv/
 venv/
